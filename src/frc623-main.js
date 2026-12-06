@@ -39,6 +39,33 @@ ${TeamPage(
 
 )}
 
+<section class="sponsorship-packet">
+    <div class="container">
+
+        <h2>2026 Sponsorship Packet</h2>
+
+        <p>
+            Interested in supporting FRC Team 623?
+            View our sponsorship packet below!
+        </p>
+
+        <div class="pdf-viewer">
+            <iframe
+                src="/FRC-623-Sponsorship-Packet-2026.pdf.pdf"
+                title="FRC 623 Sponsorship Packet 2026">
+            </iframe>
+        </div>
+
+        <a
+            href="/FRC-623-Sponsorship-Packet-2026.pdf.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="pdf-button">
+            Open or Download Sponsorship Packet
+        </a>
+
+    </div>
+</section>
 
 ${Footer()}
 
